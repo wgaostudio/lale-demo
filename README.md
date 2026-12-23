@@ -4,9 +4,10 @@ The published demo for [lale](https://github.com/wgaostudio/lale), which helps y
 the gaps in the proofs of your Overleaf paper before you submit, by checking each step in Lean 4. Live at
 **https://wgaostudio.github.io/lale-demo/**.
 
-It is written for someone about to submit a proof-heavy paper. It has a one-minute video, what lale
-caught in one lemma, and a saved run on the next: each of its 16 steps as the proof argues it, as
-lale stated it in Lean, and as that Lean reads in English. There is no server and nothing to install.
+It is written for someone about to submit a proof-heavy paper. It has a one-minute video, the
+gap lale caught in one lemma, with each of the 15 proved steps around it (as the proof argues it, as
+lale stated it in Lean, and as that Lean reads in English), and how to install it. The page needs no
+server and no install.
 
 - `index.html` is generated. Edit `tools/template.html` or `data/run.json`, then run `npm install`
   and `npm run build`. The math is rendered at build time.
