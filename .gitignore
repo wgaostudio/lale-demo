@@ -1,0 +1,4 @@
+node_modules
+.DS_Store
+# The first demo video; the page uses lale-v3.mp4
+lale.mp4
